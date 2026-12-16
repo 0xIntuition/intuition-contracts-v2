@@ -2,7 +2,7 @@ import { ethers } from 'ethers';
 
 const EXPECTED_CHAIN_ID = 13_579;
 const DEFAULT_RPC_URL = 'https://testnet.rpc.intuition.systems/http';
-const DEFAULT_MULTI_VAULT_ADDRESS = '0x19Ce0e2b5b1d2f79A713CFA5cdA6efdF7AbEcee2';
+const DEFAULT_MULTI_VAULT_ADDRESS = '0x2Ece8D4dEdcB9918A398528f3fa4688b1d2CAB91';
 const EXPLORER_BASE_URL = 'https://testnet.explorer.intuition.systems';
 
 const RESERVED_GITHUB_USER_ROUTES = new Set([

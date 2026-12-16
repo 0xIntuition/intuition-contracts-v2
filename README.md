@@ -331,25 +331,26 @@ npx tsx script/base/upgrades/generate-timelock-upgrade-and-call-calldata.ts "htt
 | Contract Name               | Address                                    | ProxyAdmin                                 |
 | --------------------------- | ------------------------------------------ | ------------------------------------------ |
 | TestTrust                   | 0xA54b4E6e356b963Ee00d1C947f478d9194a1a210 | /                                          |
-| Upgrades TimelockController | 0xE16E8e10664d399D36D2220fFA763e9367980507 | /                                          |
-| BaseEmissionsController     | 0x6B96fB3867b666A7957fa589866627ea902ec2C6 | 0x369e4C2ED9BF272CbA61Ac75ab26E8309672e344 |
+| Upgrades TimelockController | 0x0987E76F5A7C148a686b519f3D626f60A55c8E74 | /                                          |
+| BaseEmissionsController     | 0x82592aF86cb8E7BF1167464c6aAE93B2f4447dC4 | 0x1A1150097Fd4Cf967A2d7BDcC4E1a343B8EA2e6E |
 
 ### Intuition Testnet
 
 | Contract Name                 | Address                                    | ProxyAdmin                                 |
 | ----------------------------- | ------------------------------------------ | ------------------------------------------ |
 | WrappedTrust                  | 0xDE80b6EE63f7D809427CA350e30093F436A0fe35 | /                                          |
-| Upgrades TimelockController   | 0xc7721c865ba0bDf760073594922434Edc0C2d200 | /                                          |
-| Parameters TimelockController | 0x50B874C22e4D54db9ACeE181bF2D5a0663D2D70A | /                                          |
-| MultiVault                    | 0xF76d6976DeBFbB012ebc53e925BC4AEFCaA7C6c6 | 0x8D4e6d81dF3d1bc5F67A7c52d73Ac2a8fA799861 |
-| AtomWalletFactory             | 0x900cff1007055c850FB48695a3CB121290d6f17b | 0x1916673334Ed719902Cfcfd4d2Df1Dbe7dcf0455 |
-| AtomWalletBeacon              | 0x16deCCF5484bE9FFb5c8a2d800E0fdf27b876012 | /                                          |
-| AtomWarden                    | 0xf3f875E0d390C9bA8Aa21881E983baDe91866A38 | 0xb2aEdA82040F7A42a550092b656739221aC00E19 |
-| SatelliteEmissionsController  | 0x2f4ef00b05f5AA9976154125Cc46D47CAB75B1b7 | 0x36Cf9Ad9C957864bc65855B4D3bbA663c0b74fD8 |
-| TrustBonding                  | 0x9E79446fE4B1683eF1678654554535a9c90B1C3D | 0x94C1506F0C50b960c435ad3E77f1B84be356cA04 |
-| BondingCurveRegistry          | 0xb3bfd62d259E07d623844fC7bDB7D54F74Ff9052 | 0xFC34EaAa7c44Ea6E7B3191250deC4976a777498A |
-| LinearCurve                   | 0x7499bFa918DBc73Ace4A05D6194a5Cd343AE32Dd | 0x2dA7d4Cb31a2e3329BaCe291b8D5b8F38d595553 |
-| OffsetProgressiveCurve        | 0x96bb9020ba4D027E42C29eCB3CEcc2471E505E6C | 0x76c92E3A7A83dD893BF4056D2d37258e8d7BD05b |
+| Upgrades TimelockController   | 0x2c3Af9B924674096B61B72f2237B4Dc4239b7e50 | /                                          |
+| Parameters TimelockController | 0x8E1d09A611AfCcBF1EEd92Be66F518D4AEaDa649 | /                                          |
+| MultiVault                    | 0x2Ece8D4dEdcB9918A398528f3fa4688b1d2CAB91 | 0x77d17e29E07133a2E50C23B50ed3b27cf8fc1027 |
+| AtomWalletFactory             | 0xa4e96c6dB8Dd3314c64bF9d0E845A4905a8705d4 | 0x2F82e6711EE6aE8F229158EEf7Bcd7c5792e45bf |
+| AtomWalletBeacon              | 0x4B0aC884843576dBA0B0fda925f202aB8b546E33 | /                                          |
+| AtomWarden                    | 0x040B7760EFDEd7e933CFf419224b57DFB9Eb4488 | 0xfFC09Ac0CE82925E1FD97730A12D8BE03187cC24 |
+| SatelliteEmissionsController  | 0x21c20007879b560CCd3470C8F6E137B9fDf120F4 | 0x43484E19AF989c11c6F1d4035F367e8948B10a68 |
+| TrustBonding                  | 0xFd318c71928a59D49F1FC6D08B925a656688aD4E | 0x8C4c28882cB14598e10b5D596CB49CDEf3c1F6D6 |
+| BondingCurveRegistry          | 0x2AFC4949Dd3664219AA2c20133771658E93892A1 | 0xE63cC1c513d153E8fa2F21826e4c6968694E617B |
+| LinearCurve                   | 0x6df5eecd9B14E31C98A027b8634876E4805F71B0 | 0x3939A5b6794F7624156e710Cc49c037f123ca281 |
+| OffsetProgressiveCurve        | 0xE65EcaAF5964aC0d94459A66A59A8B9eBCE42CbB | 0x5863a8cfb49cb03c95150e05a6999485C175811E |
+| DynamicFeeFlatPriceCurve      | 0x9428214CA6545e653CE420e96De9F09b62feFaFe | 0x330812aD3176942b7EF6020B93b2A89629E5D3b2 |
 | Multicall3                    | 0xcA11bde05977b3631167028862bE2a173976CA11 | /                                          |
 | EntryPoint                    | 0x4337084D9E255Ff0702461CF8895CE9E3b5Ff108 | /                                          |
-| FeeProxy                      | 0x847801465DcB17811089107c0051c49E0135F6B8 | 0x98c84714656B4284ab313954d40c4F7E86a938b2 |
+| FeeProxy                      | 0xD9BAA732a542F7C964cCa1bF9a246d4a5F1A0d79 | 0x8cBcdb690f03A19CcfF47392E84ad6c2B4B57bcB |
